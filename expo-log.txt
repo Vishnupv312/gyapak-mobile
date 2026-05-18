@@ -1,0 +1,1623 @@
+2026-05-18T11:14:00.328Z expo:telemetry Switching strategy from detached to instant
+2026-05-18T11:14:00.378Z expo:telemetry Recording 1 event(s)
+2026-05-18T11:14:00.387Z expo:env Loaded environment variables from: /Users/vishnu/code/personal/React-Native/.env
+2026-05-18T11:14:00.387Z expo:env /Users/vishnu/code/personal/React-Native/.env.development does not exist, skipping this env file
+2026-05-18T11:14:00.387Z expo:env /Users/vishnu/code/personal/React-Native/.env.local does not exist, skipping this env file
+2026-05-18T11:14:00.387Z expo:env /Users/vishnu/code/personal/React-Native/.env.development.local does not exist, skipping this env file
+env: load .env
+env: export EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY
+Starting project at /Users/vishnu/code/personal/React-Native
+2026-05-18T11:14:00.467Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:00.492Z expo:utils:fileNotifier Observing /Users/vishnu/code/personal/React-Native/babel.config.js
+2026-05-18T11:14:00.494Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:00.592Z expo:start:server:devServer Stopping dev server (bundler: metro)
+2026-05-18T11:14:00.592Z expo:start:server:devServer Stopped dev server (bundler: metro)
+2026-05-18T11:14:00.607Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+Using src/app as the root directory for Expo Router.
+2026-05-18T11:14:00.920Z expo:metro:config react-native-reanimated package.json: /Users/vishnu/code/personal/React-Native/node_modules/react-native-reanimated/package.json
+2026-05-18T11:14:00.921Z expo:metro:config react-native-worklets package.json: /Users/vishnu/code/personal/React-Native/node_modules/react-native-worklets/package.json
+2026-05-18T11:14:01.097Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:01.099Z expo:metro:config react-native-reanimated package.json: /Users/vishnu/code/personal/React-Native/node_modules/react-native-reanimated/package.json
+2026-05-18T11:14:01.102Z expo:metro:config react-native-worklets package.json: /Users/vishnu/code/personal/React-Native/node_modules/react-native-worklets/package.json
+
+Expo Metro config:
+- Version: 54.0.15
+- Extensions: ts, tsx, mjs, js, jsx, json, cjs, scss, sass, css
+- React Native: /Users/vishnu/code/personal/React-Native/node_modules/react-native
+- Watch Folders: 
+- Node Module Paths: 
+- Sass: null
+- Reanimated: 4.1.7
+- Worklets: 0.5.1
+- Babel Runtime: null
+
+
+Expo Metro config:
+- Version: 54.0.15
+- Extensions: ts, tsx, mjs, js, jsx, json, cjs, scss, sass, css
+- React Native: /Users/vishnu/code/personal/React-Native/node_modules/react-native
+- Watch Folders: 
+- Node Module Paths: 
+- Sass: null
+- Reanimated: 4.1.7
+- Worklets: 0.5.1
+- Babel Runtime: null
+
+React Compiler enabled
+2026-05-18T11:14:01.125Z expo:metro:withMetroResolvers Appending 8 custom resolvers to Metro config. (has custom resolver: true)
+2026-05-18T11:14:01.125Z expo:metro:withMetroSupervisingTransformWorker Detected customized "transformerPath"
+2026-05-18T11:14:01.125Z expo:metro:withMetroSupervisingTransformWorker Applying transform worker supervisor to "transformerPath"
+2026-05-18T11:14:01.137Z expo:start:server:urlCreator URL: http://127.0.0.1:8081
+Starting Metro Bundler
+2026-05-18T11:14:01.264Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:01.266Z expo:start:server:middleware:serveStatic Serving static files from: /Users/vishnu/code/personal/React-Native/public
+2026-05-18T11:14:01.305Z expo:start:server:urlCreator URL: exp://192.168.30.111:8081
+2026-05-18T11:14:01.307Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+2026-05-18T11:14:01.317Z expo:start:server:developmentSession Development session will not ping because the user is not authenticated and there are no devices.
+2026-05-18T11:14:01.317Z expo:utils:fileNotifier Observing /Users/vishnu/code/personal/React-Native/metro.config.js
+2026-05-18T11:14:01.317Z expo:start:server:metro:waitForTypescript Watching file changes: [
+  '/Users/vishnu/code/personal/React-Native/.env.development.local',
+  '/Users/vishnu/code/personal/React-Native/.env.local',
+  '/Users/vishnu/code/personal/React-Native/.env.development',
+  '/Users/vishnu/code/personal/React-Native/.env'
+]
+2026-05-18T11:14:01.318Z expo:doctor:typescriptSupport Ensuring TypeScript support is setup
+2026-05-18T11:14:01.320Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:01.321Z expo:doctor:dependencies:getMissingPackages Required package "typescript" found (no version constraint specified).
+2026-05-18T11:14:01.321Z expo:doctor:dependencies:getMissingPackages Required package "@types/react" found (no version constraint specified).
+2026-05-18T11:14:01.323Z expo:prebuild-config:expo-splash-screen:ios config: {
+  image: './assets/images/gyapak-logo-removebg-preview.png',
+  imageWidth: 200,
+  resizeMode: 'contain',
+  backgroundColor: '#ffffff',
+  dark: { backgroundColor: '#000000' }
+}
+2026-05-18T11:14:01.324Z expo:typed-routes Ensuring typed routes side-effects are setup (experiments.typedRoutes: true, typesDirectory: /Users/vishnu/code/personal/React-Native/.expo/types)
+2026-05-18T11:14:01.332Z expo:start:server:metro:metroWatchTypeScriptFiles Waiting for TypeScript files to be added to the project...
+2026-05-18T11:14:01.349Z expo:doctor:dependencies:bundledNativeModules Fetching bundled native modules from the server...
+2026-05-18T11:14:01.783Z expo:doctor:dependencies:validate Checking dependencies for 54.0.0: {
+  '@clerk/expo': '^3.2.10',
+  '@expo/vector-icons': '^15.0.3',
+  '@hookform/resolvers': '^5.2.2',
+  '@react-navigation/bottom-tabs': '^7.4.0',
+  '@react-navigation/drawer': '^7.10.2',
+  '@react-navigation/elements': '^2.6.3',
+  '@react-navigation/native': '^7.1.8',
+  'babel-preset-expo': '~54.0.10',
+  expo: '~54.0.33',
+  'expo-constants': '~18.0.13',
+  'expo-font': '~14.0.11',
+  'expo-haptics': '~15.0.8',
+  'expo-image': '~3.0.11',
+  'expo-linking': '~8.0.11',
+  'expo-router': '~6.0.23',
+  'expo-secure-store': '~15.0.8',
+  'expo-splash-screen': '~31.0.13',
+  'expo-status-bar': '~3.0.9',
+  'expo-symbols': '~1.0.8',
+  'expo-system-ui': '~6.0.9',
+  'expo-web-browser': '~15.0.10',
+  nativewind: '^4.2.3',
+  'prettier-plugin-tailwindcss': '^0.5.14',
+  react: '19.1.0',
+  'react-dom': '19.1.0',
+  'react-hook-form': '^7.75.0',
+  'react-native': '0.81.5',
+  'react-native-gesture-handler': '~2.28.0',
+  'react-native-reanimated': '~4.1.1',
+  'react-native-safe-area-context': '~5.6.0',
+  'react-native-screens': '~4.16.0',
+  'react-native-web': '~0.21.0',
+  'react-native-worklets': '0.5.1',
+  tailwindcss: '^3.4.19',
+  zod: '^4.4.3',
+  '@types/react': '~19.1.0',
+  eslint: '^9.25.0',
+  'eslint-config-expo': '~10.0.0',
+  typescript: '~5.9.2'
+}
+2026-05-18T11:14:01.783Z expo:doctor:dependencies:validate Comparing known versions: [
+  '@expo/vector-icons',
+  'babel-preset-expo',
+  'expo',
+  'expo-constants',
+  'expo-font',
+  'expo-haptics',
+  'expo-image',
+  'expo-linking',
+  'expo-router',
+  'expo-secure-store',
+  'expo-splash-screen',
+  'expo-status-bar',
+  'expo-symbols',
+  'expo-system-ui',
+  'expo-web-browser',
+  'react',
+  'react-dom',
+  'react-native',
+  'react-native-gesture-handler',
+  'react-native-reanimated',
+  'react-native-safe-area-context',
+  'react-native-screens',
+  'react-native-web',
+  'react-native-worklets',
+  '@types/react',
+  'eslint-config-expo',
+  'typescript'
+]
+2026-05-18T11:14:01.783Z expo:doctor:dependencies:validate Skipping packages that cannot be versioned automatically: [
+  '@clerk/expo',
+  '@hookform/resolvers',
+  '@react-navigation/bottom-tabs',
+  '@react-navigation/drawer',
+  '@react-navigation/elements',
+  '@react-navigation/native',
+  'nativewind',
+  'prettier-plugin-tailwindcss',
+  'react-hook-form',
+  'tailwindcss',
+  'zod',
+  'eslint'
+]
+2026-05-18T11:14:01.789Z expo:doctor:dependencies:validate Package versions: {
+  '@expo/vector-icons': '15.1.1',
+  'babel-preset-expo': '54.0.10',
+  expo: '54.0.34',
+  'expo-constants': '18.0.13',
+  'expo-font': '14.0.11',
+  'expo-haptics': '15.0.8',
+  'expo-image': '3.0.11',
+  'expo-linking': '8.0.12',
+  'expo-router': '6.0.23',
+  'expo-secure-store': '15.0.8',
+  'expo-splash-screen': '31.0.13',
+  'expo-status-bar': '3.0.9',
+  'expo-symbols': '1.0.8',
+  'expo-system-ui': '6.0.9',
+  'expo-web-browser': '15.0.11',
+  react: '19.1.0',
+  'react-dom': '19.1.0',
+  'react-native': '0.81.5',
+  'react-native-gesture-handler': '2.28.0',
+  'react-native-reanimated': '4.1.7',
+  'react-native-safe-area-context': '5.6.2',
+  'react-native-screens': '4.16.0',
+  'react-native-web': '0.21.2',
+  'react-native-worklets': '0.5.1',
+  '@types/react': '19.1.17',
+  'eslint-config-expo': '10.0.0',
+  typescript: '5.9.3'
+}
+2026-05-18T11:14:01.791Z expo:doctor:dependencies:validate Incorrect dependencies: []
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+2026-05-18T11:14:14.048Z expo:start:server:middleware:serveStatic Maybe serve static: /logs
+2026-05-18T11:14:14.060Z expo:start:server:metro manifest {
+  apiRoutes: [],
+  htmlRoutes: [
+    {
+      file: './(root)/(tabs)/index.tsx',
+      page: '/(root)/(tabs)/index',
+      namedRegex: /^(?:\/\(root\))?(?:\/\(tabs\))?(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './index.tsx',
+      page: '/index',
+      namedRegex: /^\/(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(root)/(tabs)/saved.tsx',
+      page: '/(root)/(tabs)/saved',
+      namedRegex: /^(?:\/\(root\))?(?:\/\(tabs\))?\/saved(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(root)/(tabs)/search.tsx',
+      page: '/(root)/(tabs)/search',
+      namedRegex: /^(?:\/\(root\))?(?:\/\(tabs\))?\/search(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(root)/states.tsx',
+      page: '/(root)/states',
+      namedRegex: /^(?:\/\(root\))?\/states(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(auth)/sign-in.tsx',
+      page: '/(auth)/sign-in',
+      namedRegex: /^(?:\/\(auth\))?\/sign\-in(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(auth)/sign-up.tsx',
+      page: '/(auth)/sign-up',
+      namedRegex: /^(?:\/\(auth\))?\/sign\-up(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(root)/(tabs)/profile.tsx',
+      page: '/(root)/(tabs)/profile',
+      namedRegex: /^(?:\/\(root\))?(?:\/\(tabs\))?\/profile(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: 'expo-router/build/views/Sitemap.js',
+      page: '/_sitemap',
+      namedRegex: /^\/_sitemap(?:\/)?$/,
+      routeKeys: {},
+      generated: true
+    },
+    {
+      file: './(root)/categories.tsx',
+      page: '/(root)/categories',
+      namedRegex: /^(?:\/\(root\))?\/categories(?:\/)?$/,
+      routeKeys: {}
+    },
+    {
+      file: './(root)/notifications.tsx',
+      page: '/(root)/notifications',
+      namedRegex: /^(?:\/\(root\))?\/notifications(?:\/)?$/,
+      routeKeys: {}
+    }
+  ],
+  notFoundRoutes: [
+    {
+      file: 'expo-router/build/views/Unmatched.js',
+      page: '/+not-found',
+      namedRegex: /^(?:\/(?<notfound>.+?))?(?:\/)?$/,
+      routeKeys: [Object],
+      generated: true
+    }
+  ],
+  redirects: [],
+  rewrites: [],
+  middleware: undefined
+}
+2026-05-18T11:14:14.063Z expo:start:server:middleware:manifest Resolved entry point: node_modules/expo-router/entry.js (project root: /Users/vishnu/code/personal/React-Native)
+2026-05-18T11:14:14.065Z expo:start:server:middleware:manifest Resolved entry point: node_modules/expo-router/entry.js (project root: /Users/vishnu/code/personal/React-Native)
+2026-05-18T11:14:14.068Z expo:start:server:metro:multi-platform Enabling alias: react-native-vector-icons -> @expo/vector-icons
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+| 2026-05-18T11:14:14.345Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.345Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.348Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.348Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.349Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.349Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.349Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.349Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.350Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.351Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.351Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.351Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.351Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.351Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.352Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.528Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:14.575Z expo:babel:exports Found assignment to module.exports or exports at 10
+2026-05-18T11:14:14.596Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:14.598Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom/server.node ->  node:react-dom/server.node
+| 2026-05-18T11:14:14.578Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:14.594Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/_ctx.web.js /Users/vishnu/code/personal/React-Native/src/app ../../src/app
+| 2026-05-18T11:14:14.619Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:14.637Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:14.630Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:14.638Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/_ctx.web.js /Users/vishnu/code/personal/React-Native/src/app ../../src/app
+| 2026-05-18T11:14:14.661Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:14.703Z expo:start:server:metro:multi-platform Redirecting module "/Users/vishnu/code/personal/React-Native/node_modules/react-native-web/dist/exports/BackHandler/index.js" to shim
+| 2026-05-18T11:14:14.669Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:14.677Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:14.690Z expo:babel:exports Found assignment to module.exports or exports at 9
+2026-05-18T11:14:14.751Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): debug ->  node:debug
+2026-05-18T11:14:14.775Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-jsx-runtime.production.js
+| 2026-05-18T11:14:14.699Z expo:babel:exports Found assignment to module.exports or exports at 9
+| 2026-05-18T11:14:14.762Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:14.766Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:14.777Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:14.788Z expo:babel:exports Found assignment to module.exports or exports at 4
+2026-05-18T11:14:14.792Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-jsx-runtime.production.js
+2026-05-18T11:14:14.823Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:14.801Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:14.854Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.857Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.856Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.858Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.859Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.861Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.859Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.860Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.861Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.862Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.862Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.862Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.862Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.862Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.863Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.863Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.863Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.863Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.863Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.889Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:14.884Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.897Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.898Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.899Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.899Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.899Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.896Z expo:metro-config:supervising-transform-worker Loading custom transformer at "/Users/vishnu/code/personal/React-Native/node_modules/react-native-css-interop/dist/metro/transformer.js"
+| 2026-05-18T11:14:14.904Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-worker" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-worker/src/index.js"
+| 2026-05-18T11:14:14.906Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Assets" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Assets.js"
+| 2026-05-18T11:14:14.906Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/Bundler/util" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/Bundler/util.js"
+| 2026-05-18T11:14:14.908Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache/src/index.js"
+| 2026-05-18T11:14:14.909Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-cache-key" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-cache-key/src/index.js"
+| 2026-05-18T11:14:14.909Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-source-map" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-source-map/src/source-map.js"
+| 2026-05-18T11:14:14.909Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro-transform-plugins" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro-transform-plugins/src/index.js"
+| 2026-05-18T11:14:14.909Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/collectDependencies" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/collectDependencies.js"
+| 2026-05-18T11:14:14.910Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/generateImportNames" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/generateImportNames.js"
+| 2026-05-18T11:14:14.910Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/importLocationsPlugin" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/importLocationsPlugin.js"
+| 2026-05-18T11:14:14.910Z expo:metro-config:supervising-transform-worker:module-mapper Redirected request "metro/private/ModuleGraph/worker/JsFileWrapping" -> "/Users/vishnu/code/personal/React-Native/node_modules/metro/src/ModuleGraph/worker/JsFileWrapping.js"
+| 2026-05-18T11:14:14.989Z expo:babel:exports Found assignment to module.exports or exports at 33
+2026-05-18T11:14:15.012Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.007Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:15.046Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): fontfaceobserver ->  node:fontfaceobserver
+| 2026-05-18T11:14:15.045Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/_ctx-html.js /Users/vishnu/code/personal/React-Native/src/app ../../src/app
+2026-05-18T11:14:15.073Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.053Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:15.090Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom/client ->  node:react-dom/client
+2026-05-18T11:14:15.138Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+| 2026-05-18T11:14:15.131Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:15.200Z expo:babel:exports Found assignment to module.exports or exports at 4
+2026-05-18T11:14:15.202Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.202Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.217Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.217Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.217Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.217Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.221Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react.production.js
+2026-05-18T11:14:15.230Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.232Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.232Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.233Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.239Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.239Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.239Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.249Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.249Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.249Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.258Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.259Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.259Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.262Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.262Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.262Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.264Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.264Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.264Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.270Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.270Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.271Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.272Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.272Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.287Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.287Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.287Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.303Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.303Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.303Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.303Z expo:babel:exports Found assignment to module.exports or exports at 37
+2026-05-18T11:14:15.315Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.326Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.326Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.326Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.331Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.331Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.332Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.332Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.358Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.358Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.358Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.374Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.374Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.374Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.375Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.388Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.388Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.390Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.391Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.391Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.392Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.398Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.406Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.407Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:15.422Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:15.422Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:15.423Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:15.423Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.414Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:15.424Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:15.434Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:15.448Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:15.461Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.458Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:15.464Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:15.471Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:15.483Z expo:babel:exports Found assignment to module.exports or exports at 325
+| 2026-05-18T11:14:15.485Z expo:babel:exports Found assignment to module.exports or exports at 20
+2026-05-18T11:14:15.492Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.497Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.502Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.533Z expo:babel:exports Found assignment to module.exports or exports at 325
+2026-05-18T11:14:15.562Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): fast-deep-equal ->  node:fast-deep-equal
+| 2026-05-18T11:14:15.536Z expo:babel:exports Found assignment to module.exports or exports at 37
+2026-05-18T11:14:15.653Z expo:metro:tsconfig-paths @/src/components/shared/DrawerComponent -> /Users/vishnu/code/personal/React-Native/src/components/shared/DrawerComponent
+2026-05-18T11:14:15.724Z expo:metro:tsconfig-paths @/src/components/shared/TabsComponent -> /Users/vishnu/code/personal/React-Native/src/components/shared/TabsComponent
+2026-05-18T11:14:15.738Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.763Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): query-string ->  node:query-string
+2026-05-18T11:14:15.790Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.846Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): escape-string-regexp ->  node:escape-string-regexp
+2026-05-18T11:14:15.860Z expo:metro:tsconfig-paths @/src/components/shared/TabsComponent -> /Users/vishnu/code/personal/React-Native/src/components/shared/TabsComponent
+2026-05-18T11:14:15.873Z expo:metro:tsconfig-paths @/src/components/shared/DrawerComponent -> /Users/vishnu/code/personal/React-Native/src/components/shared/DrawerComponent
+2026-05-18T11:14:15.909Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): fast-deep-equal ->  node:fast-deep-equal
+2026-05-18T11:14:15.952Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:15.967Z expo:babel:exports Found assignment to module.exports or exports at 16
+2026-05-18T11:14:15.985Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:15.989Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): invariant ->  node:invariant
+| 2026-05-18T11:14:15.968Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:15.991Z expo:babel:exports Found assignment to module.exports or exports at 461
+| 2026-05-18T11:14:15.993Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.007Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:16.018Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:16.018Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+| 2026-05-18T11:14:16.020Z expo:babel:exports Found assignment to module.exports or exports at 52
+2026-05-18T11:14:16.023Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.029Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.030Z expo:start:server:metro:multi-platform Redirecting module "/Users/vishnu/code/personal/React-Native/node_modules/react-native-web/dist/exports/AppRegistry/AppContainer.js" to shim
+2026-05-18T11:14:16.030Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.053Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+| 2026-05-18T11:14:16.024Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:16.024Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.065Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.065Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): invariant ->  node:invariant
+| 2026-05-18T11:14:16.074Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:16.094Z expo:start:server:metro:multi-platform Redirecting module "/Users/vishnu/code/personal/React-Native/node_modules/react-native-web/dist/exports/BackHandler/index.js" to shim
+2026-05-18T11:14:16.110Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): postcss-value-parser ->  node:postcss-value-parser
+| 2026-05-18T11:14:16.084Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:16.086Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:16.090Z expo:babel:exports Found assignment to module.exports or exports at 8
+2026-05-18T11:14:16.113Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:16.113Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+| 2026-05-18T11:14:16.113Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.125Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom ->  node:react-dom
+2026-05-18T11:14:16.143Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.146Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.146Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:16.146Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:16.148Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.149Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): memoize-one ->  node:memoize-one
+2026-05-18T11:14:16.151Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.158Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.158Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:16.158Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.169Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.168Z expo:babel:exports Found assignment to module.exports or exports at 739
+2026-05-18T11:14:16.181Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.181Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:16.181Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.182Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.182Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.184Z expo:babel:exports Found assignment to module.exports or exports at 54
+| 2026-05-18T11:14:16.188Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.195Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.201Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.206Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.211Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.211Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.215Z expo:babel:exports Found assignment to module.exports or exports at 5
+| 2026-05-18T11:14:16.217Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.218Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.228Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:16.230Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:16.236Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.236Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/build/onboard/Tutorial.js /Users/vishnu/code/personal/React-Native/src/app ../../../../src/app
+| 2026-05-18T11:14:16.239Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/build/onboard/Tutorial.js /Users/vishnu/code/personal/React-Native/src/app ../../../../src/app
+| 2026-05-18T11:14:16.242Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:16.263Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.277Z expo:babel:exports Found assignment to module.exports or exports at 8
+2026-05-18T11:14:16.293Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.276Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:16.279Z expo:babel:exports Found assignment to module.exports or exports at 38
+| 2026-05-18T11:14:16.288Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:16.294Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:16.295Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.315Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:16.340Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.326Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.330Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.330Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.334Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.336Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.347Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:16.348Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:16.368Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/createForOfIteratorHelperLoose ->  node:@babel/runtime/helpers/createForOfIteratorHelperLoose
+2026-05-18T11:14:16.368Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.368Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:16.371Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): nullthrows ->  node:nullthrows
+2026-05-18T11:14:16.371Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.376Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.377Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.378Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.352Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.361Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.362Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:16.363Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.371Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:16.378Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:16.388Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.398Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.413Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-compiler-runtime.production.js
+2026-05-18T11:14:16.417Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.386Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.388Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.391Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.394Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.400Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:16.401Z expo:babel:exports Found assignment to module.exports or exports at 5
+| 2026-05-18T11:14:16.402Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:16.402Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/build/onboard/Tutorial.js /Users/vishnu/code/personal/React-Native/src/app ../../../../src/app
+| 2026-05-18T11:14:16.404Z expo:babel:exports Found assignment to module.exports or exports at 49
+| 2026-05-18T11:14:16.404Z expo:babel:exports Found assignment to module.exports or exports at 123
+| 2026-05-18T11:14:16.405Z expo:babel:router getExpoRouterAppRoot /Users/vishnu/code/personal/React-Native/node_modules/expo-router/build/onboard/Tutorial.js /Users/vishnu/code/personal/React-Native/src/app ../../../../src/app
+| 2026-05-18T11:14:16.409Z expo:babel:exports Found assignment to module.exports or exports at 11
+| 2026-05-18T11:14:16.421Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:16.421Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:16.453Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:16.454Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:16.484Z expo:metro:tsconfig-paths @/src/theme/theme -> /Users/vishnu/code/personal/React-Native/src/theme/theme
+| 2026-05-18T11:14:16.506Z expo:babel:exports Found assignment to module.exports or exports at 34
+2026-05-18T11:14:16.521Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-is.production.js
+| 2026-05-18T11:14:16.507Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.516Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:16.521Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:16.534Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:16.540Z expo:babel:exports Found assignment to module.exports or exports at 29
+2026-05-18T11:14:16.598Z expo:metro:tsconfig-paths @/src/theme/theme -> /Users/vishnu/code/personal/React-Native/src/theme/theme
+| 2026-05-18T11:14:16.618Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.684Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.690Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.705Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:16.705Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.722Z expo:babel:exports Found assignment to module.exports or exports at 123
+| 2026-05-18T11:14:16.724Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:16.786Z expo:babel:exports Found assignment to module.exports or exports at 12
+| 2026-05-18T11:14:16.876Z expo:babel:exports Found assignment to module.exports or exports at 14
+| 2026-05-18T11:14:16.899Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.917Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/createPrefixer ->  node:inline-style-prefixer/lib/createPrefixer
+| 2026-05-18T11:14:16.920Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:16.929Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:16.979Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:16.975Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:17.005Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.014Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:17.014Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/createForOfIteratorHelperLoose ->  node:@babel/runtime/helpers/createForOfIteratorHelperLoose
+2026-05-18T11:14:17.014Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:17.014Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:17.015Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:17.013Z expo:babel:exports Found assignment to module.exports or exports at 38
+| 2026-05-18T11:14:17.038Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.048Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.072Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.079Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:17.091Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.096Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.096Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.099Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.103Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.108Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:17.107Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.115Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.116Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.121Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.126Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:17.136Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.137Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.138Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.147Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.154Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.157Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.161Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.163Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.167Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.176Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.181Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:17.184Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:17.206Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:17.236Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:17.205Z expo:babel:exports Found assignment to module.exports or exports at 10
+| 2026-05-18T11:14:17.217Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.218Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.221Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:17.223Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.230Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.231Z expo:babel:exports Found assignment to module.exports or exports at 7
+2026-05-18T11:14:17.245Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:17.240Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:17.258Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): escape-string-regexp ->  node:escape-string-regexp
+| 2026-05-18T11:14:17.242Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.246Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.253Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.256Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.256Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.262Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.263Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.269Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.270Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.270Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.272Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.277Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.281Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.282Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.285Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.290Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.291Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.302Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.303Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.312Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.315Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:17.322Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.350Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+2026-05-18T11:14:17.351Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/createForOfIteratorHelperLoose ->  node:@babel/runtime/helpers/createForOfIteratorHelperLoose
+| 2026-05-18T11:14:17.318Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.319Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.339Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.349Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:17.357Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+| 2026-05-18T11:14:17.357Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.361Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.365Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.366Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.368Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.368Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:17.368Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.372Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.375Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:17.376Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.380Z expo:babel:exports Found assignment to module.exports or exports at 16
+| 2026-05-18T11:14:17.381Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.381Z expo:babel:exports Found assignment to module.exports or exports at 20
+| 2026-05-18T11:14:17.384Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.389Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:17.390Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:17.392Z expo:start:server:metro:multi-platform Using React Navigation's web modal implementation.
+2026-05-18T11:14:17.413Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): fast-deep-equal ->  node:fast-deep-equal
+| 2026-05-18T11:14:17.395Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.408Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:17.418Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:17.426Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.428Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:17.436Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:17.446Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:17.474Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.515Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:17.523Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.534Z expo:start:server:metro:multi-platform Using React Navigation's web modal implementation.
+| 2026-05-18T11:14:17.518Z expo:babel:exports Found assignment to module.exports or exports at 59
+| 2026-05-18T11:14:17.520Z expo:babel:exports Found assignment to module.exports or exports at 22
+| 2026-05-18T11:14:17.521Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:17.525Z expo:babel:exports Found assignment to module.exports or exports at 59
+| 2026-05-18T11:14:17.527Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.532Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:17.535Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:17.536Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:17.545Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:17.548Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:17.553Z expo:babel:exports Found assignment to module.exports or exports at 17
+2026-05-18T11:14:17.575Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+Web node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 31.4% (238/425)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.8% (385/520)
+| 2026-05-18T11:14:17.578Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:17.594Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:17.612Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.617Z expo:babel:exports Found assignment to module.exports or exports at 52
+| 2026-05-18T11:14:17.628Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.629Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.631Z expo:babel:exports Found assignment to module.exports or exports at 54
+| 2026-05-18T11:14:17.636Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:17.644Z expo:babel:exports Found assignment to module.exports or exports at 59
+2026-05-18T11:14:17.685Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/extends ->  node:@babel/runtime/helpers/extends
+2026-05-18T11:14:17.685Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectWithoutPropertiesLoose ->  node:@babel/runtime/helpers/objectWithoutPropertiesLoose
+2026-05-18T11:14:17.686Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.701Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/objectSpread2 ->  node:@babel/runtime/helpers/objectSpread2
+| 2026-05-18T11:14:17.772Z expo:metro-config:transform-worker Parsed client boundaries: []
+2026-05-18T11:14:17.805Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.806Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom ->  node:react-dom
+| 2026-05-18T11:14:17.776Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:17.772Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:17.821Z expo:babel:exports Found assignment to module.exports or exports at 35
+2026-05-18T11:14:17.826Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-dom-client.production.js
+| 2026-05-18T11:14:17.856Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:17.873Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/crossFade ->  node:inline-style-prefixer/lib/plugins/crossFade
+2026-05-18T11:14:17.873Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/imageSet ->  node:inline-style-prefixer/lib/plugins/imageSet
+2026-05-18T11:14:17.874Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/logical ->  node:inline-style-prefixer/lib/plugins/logical
+2026-05-18T11:14:17.874Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/position ->  node:inline-style-prefixer/lib/plugins/position
+2026-05-18T11:14:17.874Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/sizing ->  node:inline-style-prefixer/lib/plugins/sizing
+2026-05-18T11:14:17.874Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): inline-style-prefixer/lib/plugins/transition ->  node:inline-style-prefixer/lib/plugins/transition
+2026-05-18T11:14:17.889Z expo:start:server:metro:multi-platform Redirecting module "/Users/vishnu/code/personal/React-Native/node_modules/react-native-web/dist/exports/AppRegistry/AppContainer.js" to shim
+2026-05-18T11:14:17.896Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.904Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:17.904Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom/client ->  node:react-dom/client
+| 2026-05-18T11:14:17.923Z expo:babel:exports Found assignment to module.exports or exports at 461
+| 2026-05-18T11:14:17.970Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:17.976Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.981Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:17.982Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.014Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.017Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:18.019Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:18.019Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:18.022Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.022Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.033Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.043Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:18.054Z expo:prebuild-config:expo-splash-screen:ios config: {
+|   image: './assets/images/gyapak-logo-removebg-preview.png',
+|   imageWidth: 200,
+|   resizeMode: 'contain',
+|   backgroundColor: '#ffffff',
+|   dark: { backgroundColor: '#000000' }
+| }
+| 2026-05-18T11:14:18.069Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.072Z expo:babel:exports Found assignment to module.exports or exports at 38
+| 2026-05-18T11:14:18.075Z expo:babel:exports Found assignment to module.exports or exports at 14
+| 2026-05-18T11:14:18.080Z expo:babel:inline-manifest public manifest {
+|   name: 'Gyapak',
+|   slug: 'React-Native',
+|   version: '1.0.0',
+|   orientation: 'portrait',
+|   icon: './assets/images/gyapak-logo-removebg-preview.png',
+|   scheme: 'reactnative',
+|   userInterfaceStyle: 'automatic',
+|   newArchEnabled: true,
+|   web: {
+|     output: 'static',
+|     favicon: './assets/images/gyapak-logo-removebg-preview.png',
+|     meta: undefined,
+|     build: undefined,
+|     scope: undefined,
+|     crossorigin: undefined,
+|     description: undefined,
+|     startUrl: undefined,
+|     shortName: 'Gyapak',
+|     display: undefined,
+|     orientation: 'portrait',
+|     dir: undefined,
+|     barStyle: undefined,
+|     backgroundColor: undefined,
+|     themeColor: undefined,
+|     lang: undefined,
+|     name: 'Gyapak'
+|   },
+|   experiments: { typedRoutes: true, reactCompiler: true },
+|   description: undefined,
+|   sdkVersion: '54.0.0',
+|   platforms: [ 'ios', 'android', 'web' ],
+|   extra: { router: {} },
+|   primaryColor: undefined
+| }
+| 2026-05-18T11:14:18.089Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.094Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.109Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.133Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.153Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:18.155Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:18.156Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:18.168Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:18.200Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:18.172Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.174Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.182Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.183Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:18.183Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.187Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.190Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:18.190Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:18.198Z expo:babel:exports Found assignment to module.exports or exports at 37
+2026-05-18T11:14:18.204Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): invariant ->  node:invariant
+2026-05-18T11:14:18.213Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:18.228Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:18.214Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.216Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:18.220Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.221Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.225Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:18.225Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.226Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.228Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.239Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.244Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.245Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:18.249Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:18.255Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.262Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.264Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:18.267Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.268Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:18.272Z expo:babel:exports Found assignment to module.exports or exports at 51
+2026-05-18T11:14:18.285Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): query-string ->  node:query-string
+| 2026-05-18T11:14:18.284Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:18.312Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: undefined, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js)
+2026-05-18T11:14:18.316Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: undefined, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js)
+2026-05-18T11:14:18.321Z expo:metro:withMetroResolvers Number of explored stacks: 1
+2026-05-18T11:14:18.323Z expo:metro:withMetroResolvers Found inverse graph: {
+  "frames": [
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js",
+      "request": "expo-auth-session"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/index.js",
+      "request": "./useOAuth"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/index.js",
+      "request": "./hooks"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx",
+      "request": "@clerk/expo"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app?ctx=c9915d5ced2b656047aa496292a87964b21f4221",
+      "request": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx"
+    }
+  ]
+}
+| 2026-05-18T11:14:18.285Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.286Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:18.288Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.290Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:18.298Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:18.297Z expo:prebuild-config:expo-splash-screen:ios config: {
+|   image: './assets/images/gyapak-logo-removebg-preview.png',
+|   imageWidth: 200,
+|   resizeMode: 'contain',
+|   backgroundColor: '#ffffff',
+|   dark: { backgroundColor: '#000000' }
+| }
+| 2026-05-18T11:14:18.303Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:18.310Z expo:babel:exports Found assignment to module.exports or exports at 23
+2026-05-18T11:14:18.345Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: undefined, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js)
+2026-05-18T11:14:18.346Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: undefined, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js)
+2026-05-18T11:14:18.347Z expo:metro:withMetroResolvers Number of explored stacks: 1
+2026-05-18T11:14:18.348Z expo:metro:withMetroResolvers Found inverse graph: {
+  "frames": [
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js",
+      "request": "expo-auth-session"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/index.js",
+      "request": "./useSSO"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/index.js",
+      "request": "./hooks"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx",
+      "request": "@clerk/expo"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app?ctx=c9915d5ced2b656047aa496292a87964b21f4221",
+      "request": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx"
+    }
+  ]
+}
+| 2026-05-18T11:14:18.317Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.345Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.354Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:18.357Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:18.357Z expo:babel:inline-manifest public manifest {
+|   name: 'Gyapak',
+|   slug: 'React-Native',
+|   version: '1.0.0',
+|   orientation: 'portrait',
+|   icon: './assets/images/gyapak-logo-removebg-preview.png',
+|   scheme: 'reactnative',
+|   userInterfaceStyle: 'automatic',
+|   newArchEnabled: true,
+|   web: {
+|     output: 'static',
+|     favicon: './assets/images/gyapak-logo-removebg-preview.png',
+|     meta: undefined,
+|     build: undefined,
+|     scope: undefined,
+|     crossorigin: undefined,
+|     description: undefined,
+|     startUrl: undefined,
+|     shortName: 'Gyapak',
+|     display: undefined,
+|     orientation: 'portrait',
+|     dir: undefined,
+|     barStyle: undefined,
+|     backgroundColor: undefined,
+|     themeColor: undefined,
+|     lang: undefined,
+|     name: 'Gyapak'
+|   },
+|   experiments: { typedRoutes: true, reactCompiler: true },
+|   description: undefined,
+|   sdkVersion: '54.0.0',
+|   platforms: [ 'ios', 'android', 'web' ],
+|   extra: { router: {} },
+|   primaryColor: undefined
+| }
+| 2026-05-18T11:14:18.363Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:18.364Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.367Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.370Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:18.386Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-is.production.js
+| 2026-05-18T11:14:18.384Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:18.384Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.391Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.398Z expo:babel:exports Found assignment to module.exports or exports at 360
+| 2026-05-18T11:14:18.402Z expo:babel:exports Found assignment to module.exports or exports at 51
+| 2026-05-18T11:14:18.405Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:18.407Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:18.411Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.419Z expo:babel:exports Found assignment to module.exports or exports at 33
+2026-05-18T11:14:18.429Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js)
+2026-05-18T11:14:18.430Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js)
+2026-05-18T11:14:18.430Z expo:metro:withMetroResolvers Number of explored stacks: 1
+2026-05-18T11:14:18.430Z expo:metro:withMetroResolvers Found inverse graph: {
+  "frames": [
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useSSO.js",
+      "request": "expo-auth-session"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/index.js",
+      "request": "./useSSO"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/index.js",
+      "request": "./hooks"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx",
+      "request": "@clerk/expo"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app?ctx=c9915d5ced2b656047aa496292a87964b21f4221",
+      "request": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx"
+    }
+  ]
+}
+2026-05-18T11:14:18.433Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js)
+2026-05-18T11:14:18.434Z expo:metro:withMetroResolvers Custom resolver (requestPostRewrites) threw: FailedToResolveNameError. (module: expo-auth-session, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js)
+2026-05-18T11:14:18.435Z expo:metro:withMetroResolvers Number of explored stacks: 1
+2026-05-18T11:14:18.435Z expo:metro:withMetroResolvers Found inverse graph: {
+  "frames": [
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/useOAuth.js",
+      "request": "expo-auth-session"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/hooks/index.js",
+      "request": "./useOAuth"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/node_modules/@clerk/expo/dist/index.js",
+      "request": "./hooks"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx",
+      "request": "@clerk/expo"
+    },
+    {
+      "origin": "/Users/vishnu/code/personal/React-Native/src/app?ctx=c9915d5ced2b656047aa496292a87964b21f4221",
+      "request": "/Users/vishnu/code/personal/React-Native/src/app/(auth)/_layout.tsx"
+    }
+  ]
+}
+2026-05-18T11:14:18.436Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:18.420Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.425Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:18.432Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.438Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.441Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:18.469Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.584Z expo:babel:exports Found assignment to module.exports or exports at 99
+| 2026-05-18T11:14:18.601Z expo:babel:exports Found assignment to module.exports or exports at 99
+| 2026-05-18T11:14:18.708Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.723Z expo:babel:exports Found assignment to module.exports or exports at 33
+| 2026-05-18T11:14:18.731Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:18.734Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:18.748Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:18.835Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:18.989Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom/client ->  node:react-dom/client
+| 2026-05-18T11:14:19.054Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.079Z expo:babel:exports Found assignment to module.exports or exports at 38
+| 2026-05-18T11:14:19.090Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:19.101Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:19.111Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.126Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:19.137Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:19.165Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.168Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.179Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:19.188Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.204Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.221Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.230Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:19.233Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.278Z expo:babel:exports Found assignment to module.exports or exports at 26
+2026-05-18T11:14:19.317Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:19.319Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/createForOfIteratorHelperLoose ->  node:@babel/runtime/helpers/createForOfIteratorHelperLoose
+| 2026-05-18T11:14:19.322Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:19.332Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:19.356Z expo:babel:exports Found assignment to module.exports or exports at 10
+2026-05-18T11:14:19.385Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-dom.production.js
+| 2026-05-18T11:14:19.369Z expo:babel:exports Found assignment to module.exports or exports at 78
+| 2026-05-18T11:14:19.371Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.378Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:19.381Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:19.388Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.393Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:19.403Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.424Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.425Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.425Z expo:babel:exports Found assignment to module.exports or exports at 243
+| 2026-05-18T11:14:19.498Z expo:babel:exports Found assignment to module.exports or exports at 3188
+| 2026-05-18T11:14:19.502Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:19.515Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.513Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:19.520Z expo:babel:exports Found assignment to module.exports or exports at 10
+| 2026-05-18T11:14:19.525Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.528Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.529Z expo:babel:exports Found assignment to module.exports or exports at 78
+| 2026-05-18T11:14:19.534Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:19.535Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:19.538Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.540Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.544Z expo:babel:exports Found assignment to module.exports or exports at 243
+| 2026-05-18T11:14:19.631Z expo:babel:exports Found assignment to module.exports or exports at 3188
+| 2026-05-18T11:14:19.647Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.654Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.655Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.657Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.659Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.659Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:19.667Z expo:babel:exports Found assignment to module.exports or exports at 140
+2026-05-18T11:14:19.723Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:19.815Z expo:babel:exports Found assignment to module.exports or exports at 12
+2026-05-18T11:14:19.836Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:19.831Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.851Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.860Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.860Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:19.866Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:19.894Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:19.932Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:19.951Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:19.971Z expo:babel:exports Found assignment to module.exports or exports at 9
+| 2026-05-18T11:14:19.982Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:19.991Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.007Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:20.008Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.026Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.037Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:20.042Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.043Z expo:babel:exports Found assignment to module.exports or exports at 9
+| 2026-05-18T11:14:20.051Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.055Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:20.074Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:20.096Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:20.132Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-slot ->  node:@radix-ui/react-slot
+2026-05-18T11:14:20.133Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:20.098Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:20.100Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:20.110Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.112Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.124Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.173Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.222Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.281Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:20.281Z expo:babel:exports Found assignment to module.exports or exports at 24
+| 2026-05-18T11:14:20.287Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:20.289Z expo:babel:exports Found assignment to module.exports or exports at 12
+| 2026-05-18T11:14:20.290Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:20.312Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:20.351Z expo:babel:exports Found assignment to module.exports or exports at 34
+| 2026-05-18T11:14:20.359Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:20.369Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.504Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.533Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.541Z expo:babel:exports Found assignment to module.exports or exports at 59
+| 2026-05-18T11:14:20.541Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.557Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:20.600Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:20.605Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:20.606Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:20.620Z expo:babel:exports Found assignment to module.exports or exports at 80
+| 2026-05-18T11:14:20.639Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:20.684Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:20.649Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:20.684Z expo:babel:exports Found assignment to module.exports or exports at 29
+| 2026-05-18T11:14:20.686Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:20.690Z expo:babel:exports Found assignment to module.exports or exports at 24
+| 2026-05-18T11:14:20.718Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:20.722Z expo:babel:exports Found assignment to module.exports or exports at 34
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65.6% (661/816)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72.2% (662/867)
+| 2026-05-18T11:14:21.106Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:21.134Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:21.142Z expo:babel:exports Found assignment to module.exports or exports at 4
+2026-05-18T11:14:21.168Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:21.155Z expo:babel:exports Found assignment to module.exports or exports at 17
+| 2026-05-18T11:14:21.189Z expo:babel:exports Found assignment to module.exports or exports at 82
+| 2026-05-18T11:14:21.409Z expo:babel:exports Found assignment to module.exports or exports at 82
+| 2026-05-18T11:14:21.427Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.431Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.463Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.477Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.495Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.510Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.517Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.533Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.534Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.546Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.561Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.562Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.570Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.574Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.582Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.597Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.603Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.610Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.612Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.615Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.641Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.643Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.650Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.683Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.684Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.684Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:21.701Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.703Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.710Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.716Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.724Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.735Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.741Z expo:babel:exports Found assignment to module.exports or exports at 24876
+| 2026-05-18T11:14:21.742Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.746Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.752Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.755Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.773Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.779Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.780Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.783Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.800Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.807Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.828Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:21.830Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.841Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.845Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.850Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.852Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.852Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.868Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.869Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.871Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:21.918Z expo:babel:exports Found assignment to module.exports or exports at 117
+2026-05-18T11:14:22.176Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/classPrivateFieldLooseBase ->  node:@babel/runtime/helpers/classPrivateFieldLooseBase
+2026-05-18T11:14:22.177Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/classPrivateFieldLooseKey ->  node:@babel/runtime/helpers/classPrivateFieldLooseKey
+| 2026-05-18T11:14:22.186Z expo:babel:exports Found assignment to module.exports or exports at 86
+2026-05-18T11:14:22.207Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.190Z expo:babel:exports Found assignment to module.exports or exports at 57
+| 2026-05-18T11:14:22.289Z expo:babel:exports Found assignment to module.exports or exports at 57
+| 2026-05-18T11:14:22.297Z expo:babel:exports Found assignment to module.exports or exports at 86
+| 2026-05-18T11:14:22.311Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:22.314Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:22.319Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.321Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:22.329Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.330Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.407Z expo:babel:exports Found assignment to module.exports or exports at 15
+| 2026-05-18T11:14:22.414Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:22.422Z expo:babel:exports Found assignment to module.exports or exports at 48
+| 2026-05-18T11:14:22.428Z expo:babel:exports Found assignment to module.exports or exports at 48
+| 2026-05-18T11:14:22.441Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:22.450Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.455Z expo:babel:exports Found assignment to module.exports or exports at 4
+2026-05-18T11:14:22.459Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.470Z expo:babel:exports Found assignment to module.exports or exports at 4
+2026-05-18T11:14:22.568Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:22.574Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.473Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.525Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.551Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:22.567Z expo:babel:exports Found assignment to module.exports or exports at 1
+2026-05-18T11:14:22.593Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.605Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:22.616Z expo:babel:exports Found assignment to module.exports or exports at 16
+| 2026-05-18T11:14:22.624Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:22.629Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.632Z expo:babel:exports Found assignment to module.exports or exports at 141
+| 2026-05-18T11:14:22.635Z expo:babel:exports Found assignment to module.exports or exports at 24
+2026-05-18T11:14:22.643Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.643Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:22.647Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:22.674Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:22.722Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:22.730Z expo:babel:exports Found assignment to module.exports or exports at 16
+| 2026-05-18T11:14:22.738Z expo:babel:exports Found assignment to module.exports or exports at 141
+| 2026-05-18T11:14:22.751Z expo:babel:exports Found assignment to module.exports or exports at 24
+| 2026-05-18T11:14:22.753Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:22.764Z expo:babel:exports Found assignment to module.exports or exports at 7
+2026-05-18T11:14:22.801Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:22.770Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.773Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:22.868Z expo:babel:exports Found assignment to module.exports or exports at 5
+| 2026-05-18T11:14:22.868Z expo:babel:exports Found assignment to module.exports or exports at 5
+| 2026-05-18T11:14:22.952Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:22.964Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:22.969Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.972Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:22.976Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:22.976Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.984Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.987Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:22.991Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.015Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.015Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.022Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:23.025Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.029Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.039Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:23.046Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:23.059Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.063Z expo:babel:exports Found assignment to module.exports or exports at 49
+| 2026-05-18T11:14:23.065Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.078Z expo:babel:exports Found assignment to module.exports or exports at 26
+2026-05-18T11:14:23.102Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:23.088Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.109Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.173Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.179Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.190Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:23.190Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.202Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.207Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.209Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.211Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.223Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.230Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.249Z expo:babel:exports Found assignment to module.exports or exports at 25
+2026-05-18T11:14:23.252Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/classPrivateFieldLooseBase ->  node:@babel/runtime/helpers/classPrivateFieldLooseBase
+2026-05-18T11:14:23.252Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @babel/runtime/helpers/classPrivateFieldLooseKey ->  node:@babel/runtime/helpers/classPrivateFieldLooseKey
+| 2026-05-18T11:14:23.258Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:23.258Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.260Z expo:babel:exports Found assignment to module.exports or exports at 28
+| 2026-05-18T11:14:23.273Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.278Z expo:babel:exports Found assignment to module.exports or exports at 49
+| 2026-05-18T11:14:23.291Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.297Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.300Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.304Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:23.317Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:23.380Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:23.380Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:23.390Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.392Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:23.398Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.398Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.403Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.419Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:23.447Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): color ->  node:color
+| 2026-05-18T11:14:23.422Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.428Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.430Z expo:babel:exports Found assignment to module.exports or exports at 22
+| 2026-05-18T11:14:23.430Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.436Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.452Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:23.514Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:23.527Z expo:babel:exports Found assignment to module.exports or exports at 3
+2026-05-18T11:14:23.594Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.608Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-tabs, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/build/native-tabs/NativeBottomTabs/NativeTabsView.web.js)
+| 2026-05-18T11:14:23.536Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:23.578Z expo:babel:exports Found assignment to module.exports or exports at 20
+| 2026-05-18T11:14:23.580Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:23.580Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:23.583Z expo:babel:exports Found assignment to module.exports or exports at 23
+| 2026-05-18T11:14:23.589Z expo:babel:exports Found assignment to module.exports or exports at 39
+2026-05-18T11:14:23.610Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.631Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:23.631Z expo:babel:exports Found assignment to module.exports or exports at 20
+2026-05-18T11:14:23.633Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): color ->  node:color
+2026-05-18T11:14:23.652Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.652Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-refresh-runtime.production.min.js
+2026-05-18T11:14:23.661Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/scheduler.production.js
+| 2026-05-18T11:14:23.650Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:23.654Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:23.658Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:23.675Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.680Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.687Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.690Z expo:babel:exports Found assignment to module.exports or exports at 625
+| 2026-05-18T11:14:23.693Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.700Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.703Z expo:babel:exports Found assignment to module.exports or exports at 625
+| 2026-05-18T11:14:23.711Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.718Z expo:babel:exports Found assignment to module.exports or exports at 27
+| 2026-05-18T11:14:23.720Z expo:babel:exports Found assignment to module.exports or exports at 26
+| 2026-05-18T11:14:23.722Z expo:babel:exports Found assignment to module.exports or exports at 25
+| 2026-05-18T11:14:23.799Z expo:babel:exports Found assignment to module.exports or exports at 496
+2026-05-18T11:14:23.808Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.815Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): color ->  node:color
+2026-05-18T11:14:23.825Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.842Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): color ->  node:color
+| 2026-05-18T11:14:23.847Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.854Z expo:babel:exports Found assignment to module.exports or exports at 11
+| 2026-05-18T11:14:23.859Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.869Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:23.869Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:23.932Z expo:babel:exports Found assignment to module.exports or exports at 11
+2026-05-18T11:14:23.952Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:23.947Z expo:babel:exports Found assignment to module.exports or exports at 44
+| 2026-05-18T11:14:23.966Z expo:babel:exports Found assignment to module.exports or exports at 44
+2026-05-18T11:14:23.972Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.973Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:23.974Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/primitive ->  node:@radix-ui/primitive
+2026-05-18T11:14:23.974Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-context ->  node:@radix-ui/react-context
+2026-05-18T11:14:23.975Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-roving-focus, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/node_modules/@radix-ui/react-tabs/dist/index.js)
+2026-05-18T11:14:23.975Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-presence, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/node_modules/@radix-ui/react-tabs/dist/index.js)
+2026-05-18T11:14:23.975Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-primitive, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/node_modules/@radix-ui/react-tabs/dist/index.js)
+2026-05-18T11:14:23.976Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-direction ->  node:@radix-ui/react-direction
+2026-05-18T11:14:23.976Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-use-controllable-state ->  node:@radix-ui/react-use-controllable-state
+2026-05-18T11:14:23.976Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-id ->  node:@radix-ui/react-id
+2026-05-18T11:14:23.985Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:23.997Z expo:babel:exports Found assignment to module.exports or exports at 160
+| 2026-05-18T11:14:23.998Z expo:babel:exports Found assignment to module.exports or exports at 182
+| 2026-05-18T11:14:24.008Z expo:babel:exports Found assignment to module.exports or exports at 645
+| 2026-05-18T11:14:24.020Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.024Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.027Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.035Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.039Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.039Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.040Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:24.119Z expo:start:server:metro:multi-platform Redirecting module "/Users/vishnu/code/personal/React-Native/node_modules/react-native-web/dist/exports/BackHandler/index.js" to shim
+| 2026-05-18T11:14:24.137Z expo:babel:exports Found assignment to module.exports or exports at 81
+| 2026-05-18T11:14:24.145Z expo:babel:exports Found assignment to module.exports or exports at 15
+| 2026-05-18T11:14:24.158Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.169Z expo:babel:exports Found assignment to module.exports or exports at 129
+| 2026-05-18T11:14:24.207Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:24.240Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:24.215Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:24.216Z expo:babel:exports Found assignment to module.exports or exports at 1217
+| 2026-05-18T11:14:24.224Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.226Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:24.230Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.231Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.239Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.252Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:24.270Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): warn-once ->  node:warn-once
+| 2026-05-18T11:14:24.253Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.256Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.258Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.264Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.270Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.274Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.278Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.280Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.282Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:24.287Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+| 2026-05-18T11:14:24.288Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.290Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.291Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.313Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:24.321Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.332Z expo:babel:exports Found assignment to module.exports or exports at 129
+| 2026-05-18T11:14:24.336Z expo:babel:exports Found assignment to module.exports or exports at 30
+| 2026-05-18T11:14:24.345Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:24.357Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:24.360Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.375Z expo:babel:exports Found assignment to module.exports or exports at 1217
+| 2026-05-18T11:14:24.376Z expo:babel:exports Found assignment to module.exports or exports at 36
+| 2026-05-18T11:14:24.387Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:24.395Z expo:babel:exports Found assignment to module.exports or exports at 37
+2026-05-18T11:14:24.413Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:24.413Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-compose-refs ->  node:@radix-ui/react-compose-refs
+2026-05-18T11:14:24.413Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-use-layout-effect ->  node:@radix-ui/react-use-layout-effect
+2026-05-18T11:14:24.420Z expo:start:server:metro:multi-platform Virtualizing Node.js "punycode"
+2026-05-18T11:14:24.421Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:24.421Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react-dom ->  node:react-dom
+2026-05-18T11:14:24.421Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-slot ->  node:@radix-ui/react-slot
+2026-05-18T11:14:24.423Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:24.423Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/primitive ->  node:@radix-ui/primitive
+2026-05-18T11:14:24.423Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-collection, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/node_modules/@radix-ui/react-roving-focus/dist/index.js)
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-compose-refs ->  node:@radix-ui/react-compose-refs
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-context ->  node:@radix-ui/react-context
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-id ->  node:@radix-ui/react-id
+2026-05-18T11:14:24.424Z expo:metro:withMetroResolvers Custom resolver (requestCustomExternals) threw: FailedToResolveNameError. (module: @radix-ui/react-primitive, platform: web, env: node, origin: /Users/vishnu/code/personal/React-Native/node_modules/expo-router/node_modules/@radix-ui/react-roving-focus/dist/index.js)
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-use-callback-ref ->  node:@radix-ui/react-use-callback-ref
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-use-controllable-state ->  node:@radix-ui/react-use-controllable-state
+2026-05-18T11:14:24.424Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-direction ->  node:@radix-ui/react-direction
+| 2026-05-18T11:14:24.396Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.408Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.410Z expo:babel:exports Found assignment to module.exports or exports at 40
+| 2026-05-18T11:14:24.415Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.417Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.421Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.424Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.426Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.427Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.443Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:24.450Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:24.455Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-is.production.min.js
+| 2026-05-18T11:14:24.445Z expo:babel:exports Found assignment to module.exports or exports at 182
+| 2026-05-18T11:14:24.453Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:24.463Z expo:babel:exports Found assignment to module.exports or exports at 18
+| 2026-05-18T11:14:24.476Z expo:babel:exports Found assignment to module.exports or exports at 78
+| 2026-05-18T11:14:24.488Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:24.490Z expo:babel:exports Found assignment to module.exports or exports at 8
+| 2026-05-18T11:14:24.500Z expo:babel:exports Found assignment to module.exports or exports at 362
+| 2026-05-18T11:14:24.505Z expo:babel:exports Found assignment to module.exports or exports at 32
+| 2026-05-18T11:14:24.513Z expo:babel:exports Found assignment to module.exports or exports at 460
+| 2026-05-18T11:14:24.532Z expo:babel:exports Found assignment to module.exports or exports at 19
+| 2026-05-18T11:14:24.539Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.542Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.545Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.548Z expo:babel:exports Found assignment to module.exports or exports at 7
+| 2026-05-18T11:14:24.570Z expo:babel:exports Found assignment to module.exports or exports at 18
+| 2026-05-18T11:14:24.577Z expo:babel:exports Found assignment to module.exports or exports at 362
+| 2026-05-18T11:14:24.578Z expo:babel:exports Found assignment to module.exports or exports at 460
+| 2026-05-18T11:14:24.603Z expo:babel:exports Found assignment to module.exports or exports at 19
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96.6% (1092/1111)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 93.9% (1061/1095)
+| 2026-05-18T11:14:24.629Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:24.642Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.650Z expo:metro:browserslist Browserslist targets: {
+|   and_chr: 9633792,
+|   and_ff: 9830400,
+|   android: 9633792,
+|   chrome: 7143424,
+|   edge: 9568256,
+|   firefox: 9175040,
+|   ios_saf: 1180928,
+|   op_mob: 5242880,
+|   opera: 8323072,
+|   safari: 1704704,
+|   samsung: 1835008
+| }
+| 2026-05-18T11:14:24.650Z expo:metro:browserslist Browserslist targets: {
+|   and_chr: 9633792,
+|   and_ff: 9830400,
+|   android: 9633792,
+|   chrome: 7143424,
+|   edge: 9568256,
+|   firefox: 9175040,
+|   ios_saf: 1180928,
+|   op_mob: 5242880,
+|   opera: 8323072,
+|   safari: 1704704,
+|   samsung: 1835008
+| }
+| 2026-05-18T11:14:24.654Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:24.662Z expo:babel:exports Found assignment to module.exports or exports at 18
+| 2026-05-18T11:14:24.671Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.673Z expo:babel:exports Found assignment to module.exports or exports at 35
+| 2026-05-18T11:14:24.682Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.697Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:24.702Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.709Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.714Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.719Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.722Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.736Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.739Z expo:babel:exports Found assignment to module.exports or exports at 37
+| 2026-05-18T11:14:24.742Z expo:babel:exports Found assignment to module.exports or exports at 192
+| 2026-05-18T11:14:24.750Z expo:babel:exports Found assignment to module.exports or exports at 144
+| 2026-05-18T11:14:24.757Z expo:babel:exports Found assignment to module.exports or exports at 89
+2026-05-18T11:14:24.769Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): react ->  node:react
+2026-05-18T11:14:24.769Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-context ->  node:@radix-ui/react-context
+2026-05-18T11:14:24.769Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-compose-refs ->  node:@radix-ui/react-compose-refs
+2026-05-18T11:14:24.769Z expo:start:server:metro:multi-platform Virtualizing Node.js (custom): @radix-ui/react-slot ->  node:@radix-ui/react-slot
+| 2026-05-18T11:14:24.758Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.771Z expo:babel:exports Found assignment to module.exports or exports at 144
+| 2026-05-18T11:14:24.775Z expo:babel:exports Found assignment to module.exports or exports at 89
+| 2026-05-18T11:14:24.778Z expo:babel:exports Found assignment to module.exports or exports at 11
+| 2026-05-18T11:14:24.782Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.807Z expo:babel:exports Found assignment to module.exports or exports at 11
+2026-05-18T11:14:24.835Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-refresh-runtime.production.min.js
+| 2026-05-18T11:14:24.811Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:24.814Z expo:babel:exports Found assignment to module.exports or exports at 39
+| 2026-05-18T11:14:24.833Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:24.861Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:24.878Z expo:babel:exports Found assignment to module.exports or exports at 2
+| 2026-05-18T11:14:24.897Z expo:babel:exports Found assignment to module.exports or exports at 3
+| 2026-05-18T11:14:24.909Z expo:babel:exports Found assignment to module.exports or exports at 1
+| 2026-05-18T11:14:24.921Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.923Z expo:babel:exports Found assignment to module.exports or exports at 160
+| 2026-05-18T11:14:24.989Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:24.995Z expo:babel:exports Found assignment to module.exports or exports at 182
+| 2026-05-18T11:14:24.996Z expo:babel:exports Found assignment to module.exports or exports at 645
+| 2026-05-18T11:14:25.004Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.007Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.008Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.018Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.024Z expo:babel:exports Found assignment to module.exports or exports at 6
+2026-05-18T11:14:25.039Z expo:start:server:metro:multi-platform Skipping production module: ./cjs/react-is.production.min.js
+| 2026-05-18T11:14:25.026Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.029Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.035Z expo:babel:exports Found assignment to module.exports or exports at 6
+| 2026-05-18T11:14:25.036Z expo:babel:exports Found assignment to module.exports or exports at 4
+| 2026-05-18T11:14:25.051Z expo:babel:exports Found assignment to module.exports or exports at 192
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96.6% (1096/1115)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.8% (1143/1144)

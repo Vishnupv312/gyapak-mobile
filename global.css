@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 255 255;
+  --card: 249 250 251;
+
+  --foreground: 17 24 39;
+  --muted: 107 114 128;
+
+  --primary: 37 99 235;
+
+  --input: 249 250 251;
+  --border: 229 231 235;
+
+  --success: 74 222 128;
+  --destructive: 239 68 68;
+
+  --ring: 37 99 235;
+}
+
+.dark {
+  --background: 3 7 18;
+  --card: 17 24 39;
+
+  --foreground: 249 250 251;
+  --muted: 156 163 175;
+
+  --primary: 96 165 250;
+
+  --input: 17 24 39;
+  --border: 31 41 55;
+
+  --success: 74 222 128;
+  --destructive: 239 68 68;
+
+  --ring: 96 165 250;
+}
