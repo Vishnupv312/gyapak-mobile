@@ -3,31 +3,22 @@ module.exports = {
   darkMode: "class",
   presets: [require("nativewind/preset")],
   content: ["./src/App.{js,jsx,ts,tsx}", "./src/**/*.{js,jsx,ts,tsx}"],
-
   theme: {
     extend: {
-      colors: {
-        background: "rgb(var(--background) / <alpha-value>)",
-
-        card: "rgb(var(--card) / <alpha-value>)",
-
-        foreground: "rgb(var(--foreground) / <alpha-value>)",
-
-        muted: "rgb(var(--muted) / <alpha-value>)",
-
-        primary: "rgb(var(--primary) / <alpha-value>)",
-
-        success: "rgb(var(--success) / <alpha-value>)",
-
-        destructive: "rgb(var(--destructive) / <alpha-value>)",
-
-        input: "rgb(var(--input) / <alpha-value>)",
-
-        border: "rgb(var(--border) / <alpha-value>)",
-
-        ring: "rgb(var(--ring) / <alpha-value>)",
+      fontFamily: {
+        sans: ["GeistRegular"],
+        medium: ["GeistMedium"],
+        bold: ["GeistBold"],
+        mono: ["GeistMono"],
+        "hanken-grotesk": ["HankenGrotesk_400Regular"],
+        "hanken-grotesk-bold": ["HankenGrotesk_700Bold"],
+        inter: ["Inter_400Regular"],
+        "inter-medium": ["Inter_500Medium"],
+        "inter-bold": ["Inter_700Bold"],
+        fraunces: ["Fraunces_400Regular"],
+        "fraunces-bold": ["Fraunces_700Bold"],
       },
-
+      // ✅ No colors here — all colors go through usePalette
       borderRadius: {
         xs: "6px",
         sm: "10px",
@@ -35,12 +26,15 @@ module.exports = {
         lg: "20px",
         xl: "28px",
       },
-
-      boxShadow: {
-        card: "0 4px 20px rgba(0,0,0,0.05)",
+      spacing: {
+        xs: "4px",
+        sm: "8px",
+        md: "16px",
+        lg: "24px",
+        xl: "32px",
+        "2xl": "48px",
       },
     },
   },
-
   plugins: [],
 };

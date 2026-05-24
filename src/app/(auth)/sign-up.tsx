@@ -1,153 +1,175 @@
-import { zodResolver } from "@hookform/resolvers/zod";
-import { Controller, useForm } from "react-hook-form";
+import { Images } from "@/src/constants/image";
+import { SignUpComponent } from "@/src/components/sign-up/SignUpComponent";
+import { useAppTheme } from "@/src/theme/theme";
 import {
   Image,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
   Text,
-  TextInput,
-  TouchableOpacity,
   View,
 } from "react-native";
-import * as z from "zod";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-const signUpSchema = z.object({
-  fullName: z
-    .string({ error: "Name must be a string" })
-    .min(5, "Name must be at least 5 characters")
-    .max(50, "Name is too long"),
-
-  email: z
-    .string({ error: "Email must be a string" })
-    .email("Enter a valid email address"),
-  password: z.string({ error: "Password is Required" }),
-});
-
-type SignUpForm = z.infer<typeof signUpSchema>;
+const features = [
+  {
+    icon: "🧠",
+    headline: "AI Counsellor",
+    body: "Get instant explanations, strategies, and guidance whenever you're stuck.",
+  },
+  {
+    icon: "📖",
+    headline: "Smart Notes Canvas",
+    body: "Organise notes, mind maps, and concepts in one focused workspace.",
+  },
+  {
+    icon: "🔥",
+    headline: "Focus Streaks",
+    body: "Build daily momentum and stay accountable with streak tracking.",
+  },
+];
 
 const SignUp = () => {
-  const {
-    control,
-    handleSubmit,
-    formState: { errors },
-  } = useForm({
-    resolver: zodResolver(signUpSchema),
-    defaultValues: {
-      fullName: "",
-      email: "",
-      password: "",
-    },
-  });
-
-  const onSignUp = (data: SignUpForm) => {
-    console.log("Form Data", data);
-  };
+  const theme = useAppTheme();
+  const insets = useSafeAreaInsets();
 
   return (
     <KeyboardAvoidingView
       behavior={Platform.OS === "ios" ? "padding" : "height"}
-      className="flex-1 bg-white"
+      style={{ flex: 1, backgroundColor: theme.colors.background }}
     >
       <ScrollView
-        // Use contentContainerStyle for layout logic
         contentContainerStyle={{
           flexGrow: 1,
-          justifyContent: "center",
-          paddingHorizontal: 16,
-          paddingVertical: 24,
+          paddingTop: insets.top + 16,
+          paddingBottom: insets.bottom + 24,
+          paddingHorizontal: 24,
         }}
         showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
       >
-        <View>
+        {/* Brand */}
+        <View style={{ marginBottom: 32 }}>
           <Image
-            source={require("../../../assets/images/gyapak-logo-removebg-preview.png")}
-            className="w-32 h-16 mb-4"
+            source={Images.logo}
+            style={{ width: 120, height: 40 }}
             resizeMode="contain"
           />
-          <Text className="text-2xl font-bold text-black mb-6">
-            Create Account
-          </Text>
-
-          {/* Name Row */}
-          <View className="flex-row gap-4 mb-4">
-            <Controller
-              control={control}
-              name="fullName"
-              render={({ field: { onChange, onBlur, value } }) => (
-                <TextInput
-                  placeholder="Full Name"
-                  onBlur={onBlur}
-                  onChangeText={onChange}
-                  value={value}
-                  className={`flex-1 border-2 ${errors.fullName ? "border-red-400" : `border-gray-200`} rounded-xl px-4 py-3 font-medium focus:border-blue-500`}
-                />
-              )}
-            />
-            {errors.fullName && (
-              <View>
-                <Text className="font-semibold text-red-600 mt-1 ">
-                  {errors.fullName.message}
-                </Text>
-              </View>
-            )}
-          </View>
-
-          {/* Email Field - Should be full width */}
-          <View className="flex gap-4">
-            <Controller
-              name="email"
-              control={control}
-              render={({ field: { onBlur, onChange, value } }) => (
-                <TextInput
-                  placeholder="Email Address"
-                  keyboardType="email-address"
-                  value={value}
-                  onChangeText={onChange}
-                  onBlur={onBlur}
-                  autoCapitalize="none"
-                  className="w-full border-2 border-gray-200 rounded-xl px-4 py-3 font-medium focus:border-blue-500"
-                />
-              )}
-            />
-            {errors.email && (
-              <View>
-                <Text className="mt-1 text-red-500 text-semibold">
-                  {errors.email.message}
-                </Text>
-              </View>
-            )}
-
-            <Controller
-              name="password"
-              control={control}
-              render={({ field: { onChange, onBlur, value } }) => (
-                <TextInput
-                  value={value}
-                  onChangeText={onChange}
-                  onBlur={onBlur}
-                  placeholder="Password"
-                  secureTextEntry={true}
-                  autoCapitalize="none"
-                  className="w-full border-2 border-gray-200 rounded-xl px-4 py-3 font-medium focus:border-blue-500"
-                />
-              )}
-            />
-            {errors.password && (
-              <View>
-                <Text className="mt-1 text-red-500 text-semibold">
-                  {errors.password.message}
-                </Text>
-              </View>
-            )}
-          </View>
-          <TouchableOpacity
-            className="flex bg-blue-500   px-4 py-3 mt-5 rounded-lg items-center "
-            onPress={handleSubmit(onSignUp)}
-          >
-            <Text className="text-white font-bold"> Create Account</Text>
-          </TouchableOpacity>
         </View>
+
+        {/* Editorial headline */}
+        <View style={{ marginBottom: 32, gap: 8 }}>
+          <Text
+            style={{
+              fontSize: 30,
+              fontWeight: "700",
+              letterSpacing: -0.5,
+              lineHeight: 36,
+              color: theme.colors.foreground,
+            }}
+          >
+            Begin your{"\n"}
+            <Text
+              style={{
+                fontStyle: "italic",
+                color: theme.colors.primary,
+              }}
+            >
+              learning journey.
+            </Text>
+          </Text>
+          <Text
+            style={{
+              fontSize: 13,
+              fontStyle: "italic",
+              color: theme.colors.muted,
+              lineHeight: 20,
+            }}
+          >
+            "The expert in anything was once a beginner."
+          </Text>
+          <Text
+            style={{
+              fontSize: 14,
+              lineHeight: 22,
+              color: theme.colors.muted,
+              marginTop: 4,
+            }}
+          >
+            Create your account and unlock AI-powered tools for notes, revision,
+            and competitive exam preparation.
+          </Text>
+        </View>
+
+        {/* Feature cards */}
+        <View
+          style={{
+            flexDirection: "row",
+            gap: 10,
+            marginBottom: 36,
+          }}
+        >
+          {features.map(({ icon, headline, body }) => (
+            <View
+              key={headline}
+              style={{
+                flex: 1,
+                borderRadius: 16,
+                padding: 14,
+                backgroundColor: theme.colors.card,
+                borderWidth: 1,
+                borderColor: theme.colors.border,
+                gap: 6,
+              }}
+            >
+              <Text style={{ fontSize: 20 }}>{icon}</Text>
+              <Text
+                style={{
+                  fontSize: 12,
+                  fontWeight: "700",
+                  color: theme.colors.foreground,
+                }}
+              >
+                {headline}
+              </Text>
+              <Text
+                style={{
+                  fontSize: 11,
+                  lineHeight: 16,
+                  color: theme.colors.muted,
+                }}
+              >
+                {body}
+              </Text>
+            </View>
+          ))}
+        </View>
+
+        {/* Separator */}
+        <View
+          style={{
+            height: 1,
+            backgroundColor: theme.colors.border,
+            marginBottom: 36,
+          }}
+        />
+
+        {/* Form */}
+        <SignUpComponent />
+
+        {/* Trust footer */}
+        <Text
+          style={{
+            fontSize: 12,
+            color: theme.colors.muted,
+            textAlign: "center",
+            marginTop: 32,
+            lineHeight: 18,
+          }}
+        >
+          Trusted by aspirants preparing for UPSC, JEE, NEET, SSC, CAT, and
+          more.
+        </Text>
       </ScrollView>
     </KeyboardAvoidingView>
   );

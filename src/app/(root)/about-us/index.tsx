@@ -1,13 +1,13 @@
 import { Text, View } from "react-native";
 
-const StatePage = () => {
+const AboutUs = () => {
   return (
     <>
       <View>
-        <Text>state</Text>
+        <Text className="text-white">About us</Text>
       </View>
     </>
   );
 };
 
-export default StatePage;
+export default AboutUs;

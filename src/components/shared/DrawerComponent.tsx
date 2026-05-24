@@ -1,64 +1,53 @@
 import { useAppTheme } from "@/src/theme/theme";
-import Drawer from "expo-router/drawer";
+import { Drawer } from "expo-router/drawer";
+
+import CustomDrawerContent from "./CustomDrawerContent";
 import Header from "./Header";
+
 const DrawerComponent = () => {
   const theme = useAppTheme();
+
   return (
     <Drawer
+      drawerContent={(props) => <CustomDrawerContent {...props} />}
       screenOptions={{
-        header: () => <Header />, // Let the Drawer render the header for all its screens
+        header: () => <Header />,
 
         drawerType: theme.platform.drawerType,
 
         drawerStyle: {
           backgroundColor: theme.colors.drawerBackground,
         },
-
-        drawerActiveBackgroundColor: theme.colors.drawerActiveBackground,
-
-        drawerActiveTintColor: theme.colors.drawerActiveText,
-
-        drawerInactiveTintColor: theme.colors.drawerInactiveText,
-
-        headerStyle: {
-          backgroundColor: theme.colors.header,
-        },
-
-        headerTintColor: theme.colors.headerText,
-
         sceneStyle: {
           backgroundColor: theme.colors.background,
         },
       }}
     >
       <Drawer.Screen
-        name="(tabs)" // Matches the (tabs) folder inside (root)
+        name="(tabs)"
         options={{
           drawerLabel: "Home Tabs",
         }}
       />
+
       <Drawer.Screen
         name="states"
         options={{
           drawerLabel: "State",
         }}
       />
-      <Drawer.Screen
-        name="notifications"
+
+      {/* <Drawer.Screen
+        name="(tabs)/notification"
         options={{
-          drawerLabel: "Notifications",
+          drawerLabel: "Notification",
         }}
-      />
-      <Drawer.Screen
-        name="categories"
+      /> */}
+
+      {/* <Drawer.Screen
+        name="/(tabs)/categories"
         options={{
           drawerLabel: "Categories",
-        }}
-      />
-      {/* <Drawer.Screen
-        name="(tabs)"
-        options={{
-          drawerLabel: "Home Tabs",
         }}
       /> */}
     </Drawer>

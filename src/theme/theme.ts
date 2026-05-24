@@ -1,6 +1,6 @@
 // theme/theme.ts
 
-import { useColorScheme } from "react-native";
+import { useColorScheme } from "nativewind";
 import { darkColors, lightColors } from "./color";
 import { platformTheme } from "./platform";
 
@@ -32,7 +32,7 @@ export const getTheme = (scheme: "light" | "dark") => {
 };
 
 export const useAppTheme = () => {
-  const scheme = useColorScheme();
+  const { colorScheme } = useColorScheme();
 
-  return getTheme(scheme === "dark" ? "dark" : "light");
+  return getTheme(colorScheme === "dark" ? "dark" : "light");
 };
